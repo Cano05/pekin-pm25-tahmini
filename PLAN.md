@@ -63,6 +63,6 @@ Her aşama, "Bitti sayılır" satırı sağlanınca tamamlanır.
 
 ## 10. Teslim
 - [x] README ile GitHub reposu
-- [ ] Reponun **public** olduğunu gizli sekmede kontrol
-- [ ] PROJE.md'deki şart listesini tek tek işaretleme
+- [x] Reponun **public** olduğunu gizli sekmede kontrol
+- [x] PROJE.md'deki şart listesini tek tek işaretleme
 - **Bitti sayılır:** Repo bağlantısı ve rapor teslime hazır.
