@@ -1,0 +1,6 @@
+{
+  "aciklama": "Özellik seçimi denemeleri. Doğrulama RMSE (µg/m³), hibrit model, 48 saatlik pencere, ilk ayarlar (lr 1e-3, dropout 0.2), tohum 0 ve 1.",
+  "yilin_gunu_var": [59.81, 59.78],
+  "yilin_gunu_yok": [59.42, 59.57],
+  "yilin_gunu_yok_12_istasyon_pm25_var": [58.54, 58.69]
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+results/logs/
+results/runs/window*.pt
+*.db
+# Kişisel bilgi içeren rapor dosyaları
+report/
